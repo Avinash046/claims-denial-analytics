@@ -26,6 +26,15 @@ Which denials could be prevented, which denied claims should be appealed first, 
 - Payer denial rates are similar (27.69% to 28.51%).
 - 3,340 records have conflicting authorisation fields. They are flagged, not corrected.
 
+## Dashboard
+
+![Executive Overview](OUTPUTS/01_overview.png)
+![Claims Performance](OUTPUTS/02_claims.png)
+![Denial Prevention](OUTPUTS/03_prevention.png)
+![Payer Performance](OUTPUTS/04_payers.png)
+![Financial and Recovery](OUTPUTS/05_recovery.png)
+![Claim Detail](OUTPUTS/06_detail.png)
+
 ## Workflow
 
 CSV files → SQL Server (staging and reporting views) → Power BI (star schema, DAX, six pages).
